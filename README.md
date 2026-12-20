@@ -2,13 +2,13 @@
 
 NI Multisim 电子技术课程设计电路合集，用 Multisim 14 打开 .ms14 文件即可仿真。
 
-## 1. 多功能数字钟（题目4）
+## 1. 多功能数字钟
 
-文件：77-fixed.ms14
+文件夹：digital-clock/，文件：DigitalClock.ms14
 
 时、分、秒十进制显示（六位数码管）；24 小时制计时；手动校时按住 H 键调时、按住 M 键调分（短按可能被仿真漏检，建议按住或连按）；整点报时探头 X1。运行仿真，时钟从 00:00:00 开始计数。
 
-## 2. 十字路口交通信号灯控制电路（题目29）
+## 2. 十字路口交通信号灯控制电路
 
 文件夹：traffic-light/
 
@@ -16,7 +16,7 @@ NI Multisim 电子技术课程设计电路合集，用 Multisim 14 打开 .ms14 
 
 文件：TrafficLight.ms14（电路）、main.c（8051 程序源码）、TrafficLight.mcuprj / TrafficLight.mcuws（MCU 工程文件）。
 
-## 3. 循环彩灯控制器（题目30）
+## 3. 循环彩灯控制器
 
 文件夹：color-light-controller/，文件：ColorLight.ms14
 
