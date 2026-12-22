@@ -1,6 +1,6 @@
 # multisim-circuits
 
-使用 NI Multisim 14 完成的电子技术课程设计电路合集，包含 3 个可独立打开并仿真的电路项目。
+使用 NI Multisim 14 完成的电子技术课程设计电路合集，包含 4 个可独立打开并仿真的电路项目。
 
 ## 项目一览
 
@@ -9,6 +9,7 @@
 | 1 | 多功能数字钟 | 数字电路 | 24 小时计时、数码管显示、手动校时、整点报时 | [`digital-clock/`](digital-clock/) |
 | 2 | 十字路口交通信号灯控制电路 | 单片机 | 8051 + Timer0 定时、倒计时显示、市电稳压电源 | [`traffic-light/`](traffic-light/) |
 | 3 | 循环彩灯控制器 | 数字电路 | 六路彩灯顺/逆时针循环、频率可调、暂停与复位 | [`color-light-controller/`](color-light-controller/) |
+| 4 | 自动日历表 | 数字电路 | 大月 31 天 / 小月 30 天 / 二月 28 天自动调节、日/月计数器级联、1 Hz 时钟 | [`auto-calendar/`](auto-calendar/) |
 
 ## 目录结构
 
@@ -23,6 +24,8 @@ multisim-circuits/
 │   └── TrafficLight.mcuws           # MCU 工作区文件
 ├── color-light-controller/
 │   └── ColorLight.ms14              # 循环彩灯控制器电路
+├── auto-calendar/
+│   └── AutoCalendar.ms14            # 自动日历表电路
 ├── LICENSE
 └── README.md
 ```
@@ -109,6 +112,22 @@ multisim-circuits/
 - 循环频率可调
 - 具有复位、暂停、继续按钮
 - 市电供电，电源电路自行设计
+
+## 4. 自动日历表
+
+**文件：** [`auto-calendar/AutoCalendar.ms14`](auto-calendar/AutoCalendar.ms14)
+
+由电子电路实现自动日历，能够完成大月 31 天、小月 30 天、二月 28 天的自动调节。
+
+**电路组成：**
+
+| 模块 | 实现方式 | 说明 |
+| --- | --- | --- |
+| 日计数器 | 两片十进制计数器级联 | 置数（复位）后为 1，按当月天数计数 |
+| 月计数器 | 两片十进制计数器级联 | 12 循环计数 |
+| 时钟脉冲 | 1 Hz 脉冲发生器 | 作为计数器 CP |
+
+电路使用集成芯片与分立元件实现。
 
 ## 许可证
 
